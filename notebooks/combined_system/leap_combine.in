@@ -1,0 +1,12 @@
+source leaprc.gaff2
+mol0 = loadMol2 antechamber/et.mol2
+loadAmberParams parmchk2/et.frcmod
+mol1 = loadMol2 antechamber/met.mol2
+loadAmberParams parmchk2/met.frcmod
+mol2 = loadMol2 antechamber/met.mol2
+loadAmberParams parmchk2/met.frcmod
+mol3 = loadMol2 antechamber/et.mol2
+loadAmberParams parmchk2/et.frcmod
+system = combine { mol0 mol1 mol2 mol3 }
+saveAmberParm system ./combined_system/combined.prmtop ./combined_system/combined.inpcrd
+quit

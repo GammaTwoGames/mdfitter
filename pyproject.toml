@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdfitter"
+version = "0.1.0"
+description = "Python library for fitting classical MD force fields against QM and experimental data"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Andrey Nikolaev" }]
+requires-python = ">=3.10"
+keywords = [
+    "molecular dynamics",
+    "force field",
+    "force-field fitting",
+    "openmm",
+    "orca",
+    "amber",
+    "parmed",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "ParmEd>=4.2",
+    "OpenMM>=8.1",
+    "tqdm>=4.66",
+    "py3Dmol>=2.4",
+    "rdkit>=2024.3",
+    "mdtraj>=1.10",
+    "pandas>=2.0",
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+notebooks = [
+    "jupyterlab>=4.0",
+    "ipykernel>=6.0",
+    "ipywidgets>=8.0",
+]
+
+[project.urls]
+"Related manuscript" = "https://doi.org/10.64898/2026.07.31.742033"
+
+[tool.setuptools.packages.find]
+include = ["mdfitter*"]

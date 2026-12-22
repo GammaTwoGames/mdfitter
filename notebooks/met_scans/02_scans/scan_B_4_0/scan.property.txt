@@ -1,0 +1,604 @@
+*************************************************
+******************* ORCA 6.1.1 ******************
+*************************************************
+$Calculation_Status
+   &GeometryIndex 0
+   &version [&Type "String"] "6.1.1"
+   &progName [&Type "String"] "orca"
+   &Status [&Type "String"] "NORMAL TERMINATION"
+$End
+$Geometry
+   &GeometryIndex 1
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      1.998149003358   -0.096204682770    0.139514992791
+              O      4.673497026757   -0.108126921654    0.139752890139
+              H      1.312015787978    0.839169183602   -1.568761895648
+              H      1.312015937714    0.896239728447    1.815359651224
+              H      1.367797285132   -1.904279643947    0.170047766056
+              H      5.221562840804    1.645365969679    0.110054791554
+$End
+$Single_Point_Data
+   &GeometryIndex 1
+   &FinalEnergy [&Type "Double"]      -8.2218258806100000e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 2
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      1.998285307014   -0.088825622639    0.139404812995
+              O      4.674396468362   -0.104569419063    0.139686113495
+              H      1.285635152053    0.845478860554   -1.567463935122
+              H      1.285646504569    0.902493013104    1.813830996113
+              H      1.397165585389   -1.906825572516    0.170094659395
+              H      5.243908864356    1.624412373916    0.110415549241
+$End
+$Single_Point_Data
+   &GeometryIndex 2
+   &FinalEnergy [&Type "Double"]      -8.2221861164100005e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 3
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      1.998037578824   -0.083458696761    0.139325998020
+              O      4.669386405806   -0.103857936433    0.139660235228
+              H      1.262972800980    0.851661952345   -1.560467489041
+              H      1.262991310218    0.908447208464    1.806622512897
+              H      1.424267250313   -1.910272342995    0.170149953067
+              H      5.267382535600    1.609643448735    0.110676985945
+$End
+$Single_Point_Data
+   &GeometryIndex 3
+   &FinalEnergy [&Type "Double"]      -8.2223043013799995e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 4
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      1.997968286244   -0.083345413882    0.139324989432
+              O      4.666188625232   -0.104299434628    0.139659095343
+              H      1.258369618072    0.853371346904   -1.557374300967
+              H      1.258393675198    0.910062614262    1.803473196520
+              H      1.429792876080   -1.911906469079    0.170175837860
+              H      5.274324800916    1.608280989779    0.110709377930
+$End
+$Single_Point_Data
+   &GeometryIndex 4
+   &FinalEnergy [&Type "Double"]      -8.2223163063199998e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 5
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      1.998143164878   -0.084012151010    0.139334645556
+              O      4.664996564008   -0.104252350262    0.139652456499
+              H      1.258213123563    0.853726725242   -1.556466659027
+              H      1.258243068786    0.910394161213    1.802553298331
+              H      1.429839008925   -1.912533174472    0.170186829107
+              H      5.275602951582    1.608840422645    0.110707625652
+$End
+$Single_Point_Data
+   &GeometryIndex 5
+   &FinalEnergy [&Type "Double"]      -8.2223175770000001e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 6
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      1.998313221982   -0.084319226486    0.139338702207
+              O      4.664884565680   -0.104076545076    0.139646020600
+              H      1.258433073888    0.853719880453   -1.556391757922
+              H      1.258467080105    0.910387649963    1.802477277056
+              H      1.429341081187   -1.912632527467    0.170189643895
+              H      5.275598858901    1.609084401969    0.110708310282
+$End
+$Single_Point_Data
+   &GeometryIndex 6
+   &FinalEnergy [&Type "Double"]      -8.2223176740100001e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 7
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      1.998465244687   -0.084462298935    0.139340241114
+              O      4.664927666272   -0.103942884042    0.139640267825
+              H      1.258494609780    0.853681776611   -1.556386562871
+              H      1.258532310188    0.910351724344    1.802471765020
+              H      1.429028265506   -1.912630881237    0.170190939260
+              H      5.275589785309    1.609166196615    0.110711545770
+$End
+$Single_Point_Data
+   &GeometryIndex 7
+   &FinalEnergy [&Type "Double"]      -8.2223176967399993e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 8
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.000906944400   -0.074637706729    0.139174459416
+              O      4.667345202806   -0.097424839014    0.139530267548
+              H      1.262135128953    0.864423935722   -1.556567843080
+              H      1.262172837339    0.921093903670    1.802290484470
+              H      1.412345500018   -1.956218649694    0.170926541686
+              H      5.280132268226    1.614926989401    0.110614286078
+$End
+$Single_Point_Data
+   &GeometryIndex 8
+   &FinalEnergy [&Type "Double"]      -8.2248255853300005e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 9
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.001917286602   -0.071120397147    0.139114914826
+              O      4.666395571819   -0.098267739980    0.139543208038
+              H      1.261124037590    0.862078701519   -1.557147556965
+              H      1.261162812317    0.918770251943    1.802948438681
+              H      1.414115895270   -1.952938838496    0.170871671814
+              H      5.280322278144    1.613641655515    0.110637519723
+$End
+$Single_Point_Data
+   &GeometryIndex 9
+   &FinalEnergy [&Type "Double"]      -8.2248370664100001e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 10
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.003030539624   -0.067980334922    0.139061596099
+              O      4.666029468823   -0.098846819863    0.139550943618
+              H      1.259609163441    0.859646433978   -1.558497461123
+              H      1.259649613680    0.916386121044    1.804378850738
+              H      1.415164584519   -1.949778596240    0.170819051923
+              H      5.281554511655    1.612736829359    0.110655214862
+$End
+$Single_Point_Data
+   &GeometryIndex 10
+   &FinalEnergy [&Type "Double"]      -8.2248406741300002e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 11
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.003225612193   -0.067962542303    0.139061159005
+              O      4.666121041226   -0.098702921289    0.139547744056
+              H      1.259507909459    0.859413801967   -1.558660822965
+              H      1.259549008091    0.916159625997    1.804549672901
+              H      1.414801224589   -1.949586303637    0.170816069250
+              H      5.281833086184    1.612841972621    0.110654373871
+$End
+$Single_Point_Data
+   &GeometryIndex 11
+   &FinalEnergy [&Type "Double"]      -8.2248407649799997e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 12
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.003454587641   -0.068081128222    0.139062951641
+              O      4.666197099916   -0.098509188198    0.139543300662
+              H      1.259509606554    0.859246101502   -1.558715563038
+              H      1.259551703336    0.915994616039    1.804609576702
+              H      1.414317693677   -1.949481978503    0.170814710658
+              H      5.282007190620    1.612995210738    0.110653219492
+$End
+$Single_Point_Data
+   &GeometryIndex 12
+   &FinalEnergy [&Type "Double"]      -8.2248408036500003e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 13
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.005933918668   -0.058275464768    0.138897472993
+              O      4.668639089545   -0.091970379452    0.139432941815
+              H      1.263161797391    0.869964464537   -1.558896457122
+              H      1.263203896075    0.926712984112    1.804428682534
+              H      1.397549598220   -1.993046467488    0.171549976710
+              H      5.286549581843    1.618778496414    0.110555579189
+$End
+$Single_Point_Data
+   &GeometryIndex 13
+   &FinalEnergy [&Type "Double"]      -8.2259712098200009e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 14
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.006905544147   -0.054842139252    0.138839479485
+              O      4.667681599390   -0.092780200444    0.139446313702
+              H      1.262167103463    0.867665598568   -1.559487025682
+              H      1.262209474809    0.924435535158    1.805096373008
+              H      1.399273324469   -1.989849407993    0.171496115200
+              H      5.286800835463    1.617534247319    0.110576940403
+$End
+$Single_Point_Data
+   &GeometryIndex 14
+   &FinalEnergy [&Type "Double"]      -8.2259820073800007e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 15
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.007993839618   -0.051767964552    0.138787511368
+              O      4.667292148026   -0.093311845825    0.139454806138
+              H      1.260703761838    0.865252908985   -1.560796035478
+              H      1.260746576587    0.922068679343    1.806485879335
+              H      1.400258127458   -1.986742736529    0.171443847830
+              H      5.288043428215    1.616664591934    0.110592186925
+$End
+$Single_Point_Data
+   &GeometryIndex 15
+   &FinalEnergy [&Type "Double"]      -8.2259854252799993e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 16
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.008186182239   -0.051756751269    0.138787286387
+              O      4.667385200245   -0.093161608155    0.139452084660
+              H      1.260613357895    0.865020292738   -1.560946520528
+              H      1.260656334679    0.921841388434    1.806644055701
+              H      1.399886492259   -1.986554347835    0.171440736769
+              H      5.288310314426    1.616774659441    0.110590553129
+$End
+$Single_Point_Data
+   &GeometryIndex 16
+   &FinalEnergy [&Type "Double"]      -8.2259855100999992e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 17
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.008406370759   -0.051876123812    0.138789246732
+              O      4.667463348165   -0.092969077613    0.139448552152
+              H      1.260620378989    0.864856424432   -1.560993147695
+              H      1.260663598694    0.921679363298    1.806696072693
+              H      1.399411833041   -1.986455182972    0.171439165900
+              H      5.288472352095    1.616928230023    0.110588306335
+$End
+$Single_Point_Data
+   &GeometryIndex 17
+   &FinalEnergy [&Type "Double"]      -8.2259855449499995e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 18
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.010922643398   -0.042089178058    0.138624079751
+              O      4.669929729844   -0.086409619465    0.139337842750
+              H      1.264284166665    0.875550984369   -1.561173643820
+              H      1.264327386873    0.932373924574    1.806515576546
+              H      1.382559205489   -2.029996402734    0.172174053139
+              H      5.293014749472    1.622733924670    0.110490287751
+$End
+$Single_Point_Data
+   &GeometryIndex 18
+   &FinalEnergy [&Type "Double"]      -8.2259804311000000e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 19
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.011865508438   -0.038702125899    0.138566904369
+              O      4.669008443550   -0.087175602359    0.139350701912
+              H      1.263254427521    0.873261360248   -1.561815761980
+              H      1.263297729811    0.930107313081    1.807234569115
+              H      1.384232406015   -2.026839990730    0.172120799784
+              H      5.293379366408    1.621512679015    0.110510982918
+$End
+$Single_Point_Data
+   &GeometryIndex 19
+   &FinalEnergy [&Type "Double"]      -8.2259907582499991e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 20
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.012945829854   -0.035650741944    0.138515381879
+              O      4.668614763857   -0.087655147620    0.139358673983
+              H      1.261815996657    0.870819909538   -1.563114186765
+              H      1.261859438736    0.927711132447    1.808614609028
+              H      1.385139522728   -2.023733934107    0.172068422044
+              H      5.294662329909    1.620672415042    0.110525295947
+$End
+$Single_Point_Data
+   &GeometryIndex 20
+   &FinalEnergy [&Type "Double"]      -8.2259940801599996e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 21
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.013135877296   -0.035651900384    0.138515389969
+              O      4.668705773981   -0.087498078115    0.139355974502
+              H      1.261745475703    0.870589223021   -1.563249766936
+              H      1.261788962551    0.927485180774    1.808757877508
+              H      1.384753111205   -2.023553014990    0.172065390860
+              H      5.294908681007    1.620792223050    0.110523330215
+$End
+$Single_Point_Data
+   &GeometryIndex 21
+   &FinalEnergy [&Type "Double"]      -8.2259941596099999e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 22
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.013349815036   -0.035775931620    0.138517466071
+              O      4.668783779428   -0.087305622594    0.139352652095
+              H      1.261763549489    0.870428926828   -1.563288324763
+              H      1.261807100909    0.927326322054    1.808801791587
+              H      1.384280242564   -2.023459874753    0.172063850859
+              H      5.295053394317    1.620949813441    0.110520760268
+$End
+$Single_Point_Data
+   &GeometryIndex 22
+   &FinalEnergy [&Type "Double"]      -8.2259941914399999e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 23
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.015902719640   -0.026007657306    0.138352612722
+              O      4.671274796321   -0.080725680963    0.139241596288
+              H      1.265438995348    0.881099590924   -1.563468418738
+              H      1.265482546913    0.937996986533    1.808621697606
+              H      1.367342756047   -2.066977409582    0.172798342795
+              H      5.299596067473    1.626777803749    0.110422365444
+$End
+$Single_Point_Data
+   &GeometryIndex 23
+   &FinalEnergy [&Type "Double"]      -8.2250546730499998e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 24
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.016815207437   -0.022666152792    0.138296215761
+              O      4.670387577358   -0.081444487620    0.139253715234
+              H      1.264376333502    0.878816140523   -1.564158971894
+              H      1.264419921499    0.935738145545    1.809388912549
+              H      1.368962793537   -2.063860544471    0.172745738069
+              H      5.300076048410    1.625580532171    0.110442586398
+$End
+$Single_Point_Data
+   &GeometryIndex 24
+   &FinalEnergy [&Type "Double"]      -8.2250645526500001e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 25
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.017884595457   -0.019635888851    0.138245065671
+              O      4.669988546742   -0.081868467020    0.139260839793
+              H      1.262961373155    0.876342825781   -1.565448356467
+              H      1.263005024776    0.933309759118    1.810761027300
+              H      1.369792885846   -2.060754336555    0.172693328002
+              H      5.301405455765    1.624769740883    0.110456291818
+$End
+$Single_Point_Data
+   &GeometryIndex 25
+   &FinalEnergy [&Type "Double"]      -8.2250677835200001e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 26
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.018071610583   -0.019648078482    0.138245266313
+              O      4.670077343205   -0.081705068899    0.139258068192
+              H      1.262908940122    0.876113891564   -1.565570961108
+              H      1.262952606554    0.933085099581    1.810891281694
+              H      1.369394305675   -2.060580549410    0.172690405482
+              H      5.301633075604    1.624898339002    0.110454135545
+$End
+$Single_Point_Data
+   &GeometryIndex 26
+   &FinalEnergy [&Type "Double"]      -8.2250678578399992e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 27
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.018277902334   -0.019775267170    0.138247405631
+              O      4.670154580865   -0.081513532531    0.139254814538
+              H      1.262936397628    0.875957467708   -1.565603006022
+              H      1.262980082896    0.932929858387    1.810928576680
+              H      1.368926632452   -2.060493467404    0.172688949416
+              H      5.301762285566    1.625058574366    0.110451455874
+$End
+$Single_Point_Data
+   &GeometryIndex 27
+   &FinalEnergy [&Type "Double"]      -8.2250678867599998e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 28
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.020867067214   -0.010025564242    0.138082864913
+              O      4.672670402580   -0.074913310560    0.139143416090
+              H      1.266623516302    0.886604219932   -1.565782696927
+              H      1.266667201615    0.943576610729    1.810748885773
+              H      1.351904212299   -2.103986994357    0.173423038252
+              H      5.306305481732    1.630908671854    0.110352688016
+$End
+$Single_Point_Data
+   &GeometryIndex 28
+   &FinalEnergy [&Type "Double"]      -8.2233609782299997e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 29
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.021748931739   -0.006729778699    0.138027242374
+              O      4.671814141764   -0.075581519939    0.139154695755
+              H      1.265531484163    0.884324140825   -1.566518170351
+              H      1.265575194671    0.941322645836    1.811560888308
+              H      1.353467427488   -2.100908697545    0.173371079885
+              H      5.306900701917    1.629736842878    0.110372460147
+$End
+$Single_Point_Data
+   &GeometryIndex 29
+   &FinalEnergy [&Type "Double"]      -8.2233704331999995e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 30
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.022805973300   -0.003719104182    0.137976427411
+              O      4.671408298526   -0.075946246775    0.139160844787
+              H      1.264138629577    0.881815478091   -1.567799959125
+              H      1.264182383096    0.938858660806    1.812926613019
+              H      1.354220215741   -2.097800934717    0.173318636256
+              H      5.308282381503    1.628955780133    0.110385633769
+$End
+$Single_Point_Data
+   &GeometryIndex 30
+   &FinalEnergy [&Type "Double"]      -8.2233735790899996e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 31
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.022989451260   -0.003741135143    0.137976795947
+              O      4.671494926603   -0.075776880581    0.139157981889
+              H      1.264102346078    0.881588099305   -1.567911288727
+              H      1.264146106073    0.938635169735    1.813045549575
+              H      1.353811666075   -2.097633908132    0.173315824707
+              H      5.308493385653    1.629092288172    0.110383332726
+$End
+$Single_Point_Data
+   &GeometryIndex 31
+   &FinalEnergy [&Type "Double"]      -8.2233736486100000e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Geometry
+   &GeometryIndex 32
+   &NAtoms [&Type "Integer"] 6
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              C      2.023187155504   -0.003870317567    0.137978971806
+              O      4.671570995412   -0.075586827937    0.139154767806
+              H      1.264137538306    0.881435788180   -1.567938074971
+              H      1.264181304528    0.938483852709    1.813077455638
+              H      1.353351748827   -2.097552870096    0.173314465510
+              H      5.308609139166    1.629254008066    0.110380610328
+$End
+$Single_Point_Data
+   &GeometryIndex 32
+   &FinalEnergy [&Type "Double"]      -8.2233736747999995e+00  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$Calculation_Info
+   &GeometryIndex 32
+   &Mult [&Type "Integer"] 1
+   &Charge [&Type "Integer"] 0
+   &NumOfAtoms [&Type "Integer"] 6
+   &NumOfElectrons [&Type "Integer"] 0
+   &NumOfBasisFuncts [&Type "Integer"] 0
+   &NumOfAuxCBasisFuncts [&Type "Integer"] 0
+   &NumOfAuxJBasisFuncts [&Type "Integer"] 0
+   &NumOfAuxJKBasisFuncts [&Type "Integer"] 0
+   &NumOfCABSBasisFuncts [&Type "Integer"] 0
+$End
+$Calculation_Timings
+   &GeometryIndex 32
+   &GSTEP [&Type "Double"]       3.1124000000000013e-02
+   &XTB [&Type "Double"]       7.3199100000000039e-01
+   &XTBGRAD [&Type "Double"]       2.5759999999999672e-03
+   &SUM [&Type "Double"]       7.6569100000000034e-01
+$End

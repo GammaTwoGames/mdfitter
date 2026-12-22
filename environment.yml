@@ -1,0 +1,28 @@
+# Installation environment for mdfitter and its example notebooks.
+# For versions recorded in the authors' working environment, see environment-tested.yml.
+name: md_fitter_env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  # External command-line tools (ORCA and Multiwfn require separate setup).
+  - ambertools>=23
+  - openbabel>=3.1
+  # Python runtime dependencies (mirror pyproject.toml).
+  - numpy>=2.0
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - parmed>=4.2
+  - openmm>=8.1
+  - tqdm>=4.66
+  - py3dmol>=2.4
+  - rdkit>=2024.3
+  - mdtraj>=1.10
+  - pandas>=2.0
+  - pillow>=10.0
+  # Notebook dependencies (the optional 'notebooks' extra in pyproject.toml).
+  - jupyterlab>=4.0
+  - ipykernel>=6.0
+  - ipywidgets>=8.0

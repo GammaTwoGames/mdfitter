@@ -1,0 +1,8 @@
+source leaprc.gaff2
+source leaprc.water.tip3p
+MOL = loadmol2 antechamber/et.mol2
+loadamberparams parmchk2/et.frcmod
+solvateBox MOL TIP3PBOX 10.0 iso
+saveamberparm MOL ./et_md/tleap/et_solvated.prmtop ./et_md/tleap/et_solvated.inpcrd
+savepdb MOL ./et_md/tleap/et_solvated.pdb
+quit
